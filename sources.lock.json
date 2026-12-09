@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T02:27:58.707Z",
+  "updatedAt": "2026-12-09T22:41:52.707Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -78,9 +78,9 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "d3de0414597857bcd810bef789a7926560e37580",
-      "commitDate": "2026-12-08T18:39:06+08:00",
-      "fileCount": 104
+      "sha": "3f42b33a74c93e931840d439e952eb20a4cc4c77",
+      "commitDate": "2026-12-09T12:26:22+08:00",
+      "fileCount": 106
     },
     "enterprise-deep-research": {
       "type": "git",
@@ -218,9 +218,9 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "a8a674681e5297ce700ba9393e11cff451f2768a",
-      "commitDate": "2026-11-21T03:52:32Z",
-      "fileCount": 27
+      "sha": "3a62f72943eb37bd8ddf1e2588d5f94c487ade92",
+      "commitDate": "2026-12-09T18:26:48Z",
+      "fileCount": 28
     }
   },
   "trackedRuntimes": {
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "f99a36b0caa8df4ebdbfba1d0150760d6ed81896"
+      "sha": "0c9dccd08a5c5956cb774021df12ce08502463c6"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -246,7 +246,7 @@
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
       "branch": "main",
       "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
-      "sha": "481fa3c18948c342d68452c9fdaa9b04f74f36c4"
+      "sha": "aac217ab8a62f0beede6725118b7bc353619dac7"
     },
     "gpt-researcher": {
       "repo": "https://github.com/assafelovic/gpt-researcher.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "2f80ebeb71fd6f8914dfef38448d517281f1742d"
+      "sha": "79f92b907c7ae4ab9eaedf034b56bb118026421f"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -294,7 +294,7 @@
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
       "branch": "main",
       "role": "Zero-login 26-platform social & web extraction engine powering live research collection",
-      "sha": "e2540500cbec9f01cf66f2f6aebbf1178dc562f8"
+      "sha": "c10255360da5e1f060b2baf058a664e8fb2f75d8"
     },
     "tavily-mcp": {
       "repo": "https://github.com/tavily-ai/tavily-mcp.git",

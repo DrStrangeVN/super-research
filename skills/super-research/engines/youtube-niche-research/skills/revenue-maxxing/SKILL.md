@@ -4,7 +4,7 @@ description: Use when the user wants to raise what a YouTube channel or niche ea
 license: MIT
 metadata:
   author: tubelab
-  version: "6.6"
+  version: "6.7"
   requires: tubelab-mcp
 ---
 
@@ -21,8 +21,8 @@ Top-earning channels stack five layers: sponsors, buyer intent (videos promising
 1. No channel? Score what a newcomer should build.
 2. Read the channel's About, top and newest videos, descriptions, thumbnails and two transcripts (reads are often spoken). Note each offer, list and sponsor.
 3. Look up the channel and the peer that earns in the most ways by handle, one per search, no other filter, not even `publishedAtFrom`. Find peers selling to the same viewers in any format: ones the user names or you know, read for free; one or two searches seeded with the channel, with `publishedAtFrom` and `classificationQuality` `"neutral"` or above; and one with niche words and `detectionsMonetization` course, product, community and services, for sellers and prices. Drop hits whose audience estimate differs.
-4. Open peers' offers and sponsor reads: what, price, link. Read that peer's top transcript.
-5. Mine comments on the top five to ten videos for pains: questions, complaints, "how do I", "I wish", favouring the richest viewers.
+4. List brands sponsoring same-size channels with this audience. Open peers' offers and sponsor reads: what, price, link. Read that peer's top transcript.
+5. Mine comments on the top five to ten videos for pains, favouring the richest viewers.
 6. Score each layer ✅ 100, 🟡 50, ❌ 0.
    - Sponsors: ✅ for regular reads, 🟡 for occasional reads or affiliate links only. Also ✅ when its own products fill that slot. A read against the channel's message counts as none.
    - Buyer intent: ✅ when most top videos promise a result a product could deliver, 🟡 for some. Also ✅ when its average views beat peers earning well without promising results.
@@ -159,9 +159,10 @@ td,th{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:
 <details class="row">
   <summary><span>Sponsors on channels like this<small>{n} brands</small></span></summary>
   <div class="proof">
-    {Up to eight, the brand on the most peers first. Label an affiliate program as one, not as a sponsor. ✅ when this channel already works with the brand.}
+    <p class="mut">Counted on a sample of similar channels. Detection reads only a few videos per channel, so each count is a minimum.</p>
+    {Up to eight, the brand on the most channels first. Label an affiliate program as one, not as a sponsor. ✅ when this channel already works with the brand.}
     <ul>
-      <li><a href="{the link the peer gives}">{brand}</a> {✅} · <a href="{url}">{channel}</a> (<a href="{video or moment url}">{sponsor read, or link in description}</a>)</li>
+      <li><a href="{the brand's website, or the link a peer gives}">{brand}</a> {✅} · on at least {n} similar channels · <a href="{url}">{channel}</a> {only for a peer you read: (<a href="{video or moment url}">sponsor read, or link in description</a>)}</li>
     </ul>
   </div>
 </details>

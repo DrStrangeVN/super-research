@@ -14,7 +14,7 @@ Read **only** the specific `SKILL.md` needed for the current task.
 
 | Skill | Entry | Purpose |
 |---|---|---|
-| `ecommerce-1688-procurement` | [1688-procurement/SKILL.md](1688-procurement/SKILL.md) | Assist with authorized 1688 procurement through Nexscope, including OAuth authorization, addresses, SKUs, order previews, confirmed order creation, payment links, order status, logistics, cancellation, receipt confirmati |
+| `ecommerce.1688-procurement` | [1688-procurement/SKILL.md](1688-procurement/SKILL.md) | Assist with authorized 1688 procurement through Nexscope, including OAuth authorization, addresses, SKUs, order previews, confirmed order creation, payment links, order status, logistics, cancellation, receipt confirmati |
 
 ## 1688-search
 
