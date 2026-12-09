@@ -1,0 +1,43 @@
+name: Upstream Research Engine Sync
+
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync upstream research, niche & synthesis engines
+        run: |
+          node scripts/sync.mjs --ci
+          node scripts/sync.mjs --validate
+          node scripts/recommend.mjs --self-test
+          node scripts/brief.mjs --self-test
+          node scripts/score.mjs --self-test
+          node scripts/verify.mjs --self-test
+
+      - name: Commit & push if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "chore(sync): auto-sync upstream engines [skip ci]"
+            git pull --rebase origin main || { git rebase --abort || true; exit 1; }
+            git push origin main
+          else
+            echo "No upstream changes."
+          fi
