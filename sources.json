@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "enginesDir": "skills/super-research/engines",
+  "lockFile": "sources.lock.json",
+  "watchFile": "UPSTREAM-WATCH.md",
+  "engines": {
+    "hyperresearch": {
+      "type": "git",
+      "repo": "https://github.com/jordan-gibbs/hyperresearch.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/deep-research"],
+      "copies": [
+        { "from": "skills/deep-research", "to": "deep-research" }
+      ],
+      "entrySkill": "deep-research/SKILL.md"
+    },
+    "deep-research-hitl": {
+      "type": "git",
+      "repo": "https://github.com/Weizhena/Deep-Research-skills.git",
+      "branch": "master",
+      "license": "MIT",
+      "sparsePaths": ["skills/research-codex-en", "agents"],
+      "copies": [
+        { "from": "skills/research-codex-en", "to": "en" },
+        { "from": "agents", "to": "agents" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "enterprise-deep-research": {
+      "type": "git",
+      "repo": "https://github.com/199-biotechnologies/claude-deep-research-skill.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["reference", "schemas", "templates", "scripts"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": "reference", "to": "reference" },
+        { "from": "schemas", "to": "schemas" },
+        { "from": "templates", "to": "templates" }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "analytical-deep-research": {
+      "type": "git",
+      "repo": "https://github.com/SeanEllyJames/deep-research-skill.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "copies": [
+        { "from": "SKILL.en.md", "to": "SKILL.en.md" },
+        { "from": "SKILL.md", "to": "SKILL.md" }
+      ],
+      "entrySkill": "SKILL.en.md"
+    },
+    "adversarial-research": {
+      "type": "git",
+      "repo": "https://github.com/tonyazhuuki/deep-research-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["research"],
+      "copies": [
+        { "from": "research", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "last30days-pulse": {
+      "type": "git",
+      "repo": "https://github.com/mvanhorn/last30days-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/last30days", "docs"],
+      "copies": [
+        { "from": "skills/last30days", "to": "last30days" },
+        { "from": "docs", "to": "docs" }
+      ],
+      "entrySkill": "last30days/SKILL.md"
+    },
+    "x-deep-research": {
+      "type": "git",
+      "repo": "https://github.com/rohunvora/x-research-skill.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["references"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": "references", "to": "references" }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "bettafish-opinion": {
+      "type": "git",
+      "repo": "https://github.com/XiaoMaColtAI/BettaFish-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["references", "subskills"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": "references", "to": "references" },
+        { "from": "subskills", "to": "subskills" }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "startup-validation": {
+      "type": "git",
+      "repo": "https://github.com/ferdinandobons/startup-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [
+        "startup-competitors",
+        "startup-design",
+        "startup-pitch",
+        "startup-positioning"
+      ],
+      "copies": [
+        { "from": "startup-competitors", "to": "startup-competitors" },
+        { "from": "startup-design", "to": "startup-design" },
+        { "from": "startup-pitch", "to": "startup-pitch" },
+        { "from": "startup-positioning", "to": "startup-positioning" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "domain-product-research": {
+      "type": "git",
+      "repo": "https://github.com/Cindyzhan1/domain-aware-product-research-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "idea-validation-vc": {
+      "type": "git",
+      "repo": "https://github.com/MaxKmet/idea-validation-agents.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [".claude/skills", "workflows"],
+      "copies": [
+        { "from": ".claude/skills", "to": "skills" },
+        { "from": "workflows", "to": "workflows" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "youtube-niche-research": {
+      "type": "git",
+      "repo": "https://github.com/TubeLabHQ/youtube-research-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills", "playbooks", "agents"],
+      "copies": [
+        { "from": "skills", "to": "skills" },
+        { "from": "playbooks", "to": "playbooks" },
+        { "from": "agents", "to": "agents" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "ajtbd-next-move": {
+      "type": "git",
+      "repo": "https://github.com/zamesin/Next-Move-Theory-Canon-and-Skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["Skills/claude", "Next-Move-Theory-Canon"],
+      "copies": [
+        { "from": "Skills/claude", "to": "skills" },
+        { "from": "Next-Move-Theory-Canon", "to": "canon" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "startup-ideation-kit": {
+      "type": "git",
+      "repo": "https://github.com/mohamedameen-io/StartupKit.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills", "templates"],
+      "copies": [
+        { "from": "skills", "to": "skills" },
+        { "from": "templates", "to": "templates" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "ecommerce-niche-pack": {
+      "type": "git",
+      "repo": "https://github.com/nexscope-ai/nexscope-ecommerce-skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": [
+        "ecommerce-1688-procurement",
+        "ecommerce-1688-product-billboard",
+        "ecommerce-1688-product-search",
+        "ecommerce-amazon-competitor-lookup",
+        "ecommerce-amazon-market-research",
+        "ecommerce-amazon-niche-info",
+        "ecommerce-amazon-niche-reviews-by-keyword",
+        "ecommerce-amazon-product-discovery",
+        "ecommerce-chuhaijiang-tiktok-ads",
+        "ecommerce-chuhaijiang-tiktok-product",
+        "ecommerce-chuhaijiang-tiktok-shop",
+        "ecommerce-chuhaijiang-tiktok-video",
+        "ecommerce-google-patent-search",
+        "ecommerce-google-trends-by-keywords",
+        "ecommerce-google-trends-by-time"
+      ],
+      "copies": [
+        { "from": "ecommerce-1688-procurement", "to": "1688-procurement" },
+        { "from": "ecommerce-1688-product-billboard", "to": "1688-billboard" },
+        { "from": "ecommerce-1688-product-search", "to": "1688-search" },
+        { "from": "ecommerce-amazon-competitor-lookup", "to": "amazon-competitor" },
+        { "from": "ecommerce-amazon-market-research", "to": "amazon-market-research" },
+        { "from": "ecommerce-amazon-niche-info", "to": "amazon-niche-info" },
+        { "from": "ecommerce-amazon-niche-reviews-by-keyword", "to": "amazon-niche-reviews" },
+        { "from": "ecommerce-amazon-product-discovery", "to": "amazon-product-discovery" },
+        { "from": "ecommerce-chuhaijiang-tiktok-ads", "to": "tiktok-ads" },
+        { "from": "ecommerce-chuhaijiang-tiktok-product", "to": "tiktok-product" },
+        { "from": "ecommerce-chuhaijiang-tiktok-shop", "to": "tiktok-shop" },
+        { "from": "ecommerce-chuhaijiang-tiktok-video", "to": "tiktok-video" },
+        { "from": "ecommerce-google-patent-search", "to": "google-patent-search" },
+        { "from": "ecommerce-google-trends-by-keywords", "to": "google-trends-keywords" },
+        { "from": "ecommerce-google-trends-by-time", "to": "google-trends-time" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "user-research-voc": {
+      "type": "git",
+      "repo": "https://github.com/cookiy-ai/user-research-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["references"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": "references", "to": "references" }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "product-discovery-ops": {
+      "type": "git",
+      "repo": "https://github.com/levnikolaevich/claude-code-skills.git",
+      "branch": "master",
+      "license": "MIT",
+      "sparsePaths": ["plugins/product-discovery-suite/skills"],
+      "copies": [
+        { "from": "plugins/product-discovery-suite/skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "equity-deep-dive": {
+      "type": "git",
+      "repo": "https://github.com/rollingSirius/equity-research-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["industries", "references"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": "industries", "to": "industries" },
+        { "from": "references", "to": "references" }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "industry-research-pack": {
+      "type": "git",
+      "repo": "https://github.com/hexiaofeier/hehe-industry-research-skill-pack.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [
+        { "from": "skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "disciplined-market-analyst": {
+      "type": "git",
+      "repo": "https://github.com/genli-ai/market-research-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills", "docs"],
+      "copies": [
+        { "from": "skills", "to": "skills" },
+        { "from": "docs", "to": "docs" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "marketing-research-models": {
+      "type": "git",
+      "repo": "https://github.com/ishwarjha/claude-marketing-research-skill.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["marketing-research"],
+      "copies": [
+        { "from": "marketing-research", "to": "." }
+      ],
+      "entrySkill": "SKILL.md"
+    },
+    "notebooklm-synthesis": {
+      "type": "git",
+      "repo": "https://github.com/claude-world/notebooklm-skill.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["references"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": "references", "to": "references" }
+      ],
+      "entrySkill": "SKILL.md"
+    }
+  },
+  "trackedRuntimes": {
+    "super-crawl": {
+      "repo": "https://github.com/DrStrangeVN/super-crawl.git",
+      "branch": "main",
+      "role": "Zero-login 26-platform social & web extraction engine powering live research collection"
+    },
+    "deer-flow": {
+      "repo": "https://github.com/bytedance/deer-flow.git",
+      "branch": "main",
+      "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation"
+    },
+    "storm": {
+      "repo": "https://github.com/stanford-oval/storm.git",
+      "branch": "main",
+      "role": "Multi-perspective persona interview & citation-verified Wikipedia-style topic synthesis"
+    },
+    "gpt-researcher": {
+      "repo": "https://github.com/assafelovic/gpt-researcher.git",
+      "branch": "master",
+      "role": "Parallel autonomous web & local-document deep research report generator"
+    },
+    "tongyi-deepresearch": {
+      "repo": "https://github.com/Alibaba-NLP/DeepResearch.git",
+      "branch": "main",
+      "role": "Open-weights long-horizon deep research agent architecture"
+    },
+    "open-deep-research": {
+      "repo": "https://github.com/langchain-ai/open_deep_research.git",
+      "branch": "main",
+      "role": "Modular LangGraph deep research workflow with MCP search/extract integration"
+    },
+    "local-deep-research": {
+      "repo": "https://github.com/LearningCircuit/local-deep-research.git",
+      "branch": "main",
+      "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs"
+    },
+    "mirofish": {
+      "repo": "https://github.com/666ghj/MiroFish.git",
+      "branch": "main",
+      "role": "Swarm intelligence simulation & multi-agent trend/market prediction engine"
+    },
+    "trendradar": {
+      "repo": "https://github.com/sansan0/TrendRadar.git",
+      "branch": "master",
+      "role": "Multi-platform real-time trend radar, RSS aggregation, MCP analysis & smart alerts"
+    },
+    "bettafish": {
+      "repo": "https://github.com/666ghj/BettaFish.git",
+      "branch": "main",
+      "role": "Framework-free multi-agent public opinion & sentiment analysis engine"
+    },
+    "open-notebook": {
+      "repo": "https://github.com/lfnovo/open-notebook.git",
+      "branch": "main",
+      "role": "Self-hosted open-source NotebookLM alternative for multi-document synthesis"
+    },
+    "searxng": {
+      "repo": "https://github.com/searxng/searxng.git",
+      "branch": "master",
+      "role": "Self-hosted privacy-first metasearch engine (zero API key limits)"
+    },
+    "vane": {
+      "repo": "https://github.com/ItzCrazyKns/Vane.git",
+      "branch": "master",
+      "role": "Self-hosted AI answering engine (formerly Perplexica)"
+    },
+    "firecrawl-mcp": {
+      "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
+      "branch": "main",
+      "role": "MCP server for web search, clean Markdown scraping, mapping & extraction"
+    },
+    "exa-mcp": {
+      "repo": "https://github.com/exa-labs/exa-mcp-server.git",
+      "branch": "main",
+      "role": "Neural semantic web search & company/topic retrieval MCP server"
+    },
+    "tavily-mcp": {
+      "repo": "https://github.com/tavily-ai/tavily-mcp.git",
+      "branch": "main",
+      "role": "Real-time AI search, extract, map & crawl MCP server"
+    }
+  }
+}

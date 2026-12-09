@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "playbooks": {
+    "niche-discovery": {
+      "name": "Niche Discovery & Opportunity Mapping",
+      "file": "companions/playbooks/01-niche-discovery.md",
+      "template": "companions/templates/niche-scorecard.md"
+    },
+    "idea-stress-test": {
+      "name": "Idea Validation & Hard Kill-Switch Stress Test",
+      "file": "companions/playbooks/02-idea-stress-test.md",
+      "template": "companions/templates/niche-scorecard.md"
+    },
+    "competitor-teardown": {
+      "name": "Multi-Wave Competitor & Feature-Gap Teardown",
+      "file": "companions/playbooks/03-competitor-teardown.md",
+      "template": "companions/templates/evidence-ledger.md"
+    },
+    "voc-pain-mining": {
+      "name": "VoC Pain-Point Mining & AJTBD Discovery",
+      "file": "companions/playbooks/04-voc-pain-mining.md",
+      "template": "companions/templates/evidence-ledger.md"
+    },
+    "market-sizing-report": {
+      "name": "Consulting-Grade Market, Industry & Equity Research",
+      "file": "companions/playbooks/05-market-sizing-report.md",
+      "template": "companions/templates/executive-proposal-report.md"
+    },
+    "trend-radar-30d": {
+      "name": "30-Day Trend Radar & Social Signal Intelligence",
+      "file": "companions/playbooks/06-trend-radar-30d.md",
+      "template": "companions/templates/evidence-ledger.md"
+    },
+    "vn-niche-playbook": {
+      "name": "Vietnam Market Niche & Commerce Intelligence",
+      "file": "companions/playbooks/07-vn-niche-playbook.md",
+      "template": "companions/templates/executive-proposal-report.md"
+    },
+    "deep-synthesis-proposal": {
+      "name": "Multi-Source Deep Research & Executive Proposal Synthesis",
+      "file": "companions/playbooks/08-deep-synthesis-proposal.md",
+      "template": "companions/templates/executive-proposal-report.md"
+    }
+  },
+  "archetypes": [
+    {
+      "id": "saas-app-niche-hunt",
+      "title": "Micro-SaaS, macOS/iOS App & AI Tool Niche Discovery",
+      "playbook": "niche-discovery",
+      "keywords": ["tim ngach", "ngach", "niche", "micro saas", "micro-saas", "ngach app", "ngach phan mem", "co hoi kinh doanh", "blue ocean", "thi truong ngach", "san pham so"],
+      "engineRefs": [
+        "engines/startup-ideation-kit/INDEX.md",
+        "engines/idea-validation-vc/INDEX.md",
+        "engines/domain-product-research/SKILL.md"
+      ],
+      "cliHint": "super-research-brief --type niche && super-research-score compare"
+    },
+    {
+      "id": "ecommerce-1688-tiktok-niche",
+      "title": "E-Commerce, TikTok Shop, Shopee, Amazon & 1688 Product/Niche Research",
+      "playbook": "vn-niche-playbook",
+      "keywords": ["tiktok shop", "shopee", "1688", "amazon", "dropship", "tmdt", "ecommerce", "san pham win", "nguon hang", "tim san pham", "ngach ban hang", "pod", "etsy"],
+      "engineRefs": [
+        "engines/ecommerce-niche-pack/INDEX.md",
+        "engines/last30days-pulse/last30days/SKILL.md",
+        "engines/disciplined-market-analyst/INDEX.md"
+      ],
+      "cliHint": "super-research-brief --type niche --market vn"
+    },
+    {
+      "id": "youtube-creator-niche",
+      "title": "YouTube & Creator Channel Niche, Outliers & Monetization Gap",
+      "playbook": "niche-discovery",
+      "keywords": ["ngach youtube", "youtube niche", "outlier", "kenh youtube", "faceless", "content niche", "ngach kenh", "chu de video", "monetization gap"],
+      "engineRefs": [
+        "engines/youtube-niche-research/INDEX.md",
+        "engines/last30days-pulse/last30days/SKILL.md",
+        "engines/bettafish-opinion/SKILL.md"
+      ],
+      "cliHint": "super-research-brief --type niche"
+    },
+    {
+      "id": "idea-stress-test-kill-gate",
+      "title": "Evidence-Backed Startup / Product Idea Stress-Test (GO/NARROW/PIVOT/KILL)",
+      "playbook": "idea-stress-test",
+      "keywords": ["y tuong", "phan tich y tuong", "kiem dinh y tuong", "validate idea", "idea validation", "co nen lam khong", "stress test", "danh gia y tuong", "kha thi", "go no go", "kill switch"],
+      "engineRefs": [
+        "engines/idea-validation-vc/INDEX.md",
+        "engines/startup-validation/INDEX.md",
+        "engines/adversarial-research/SKILL.md"
+      ],
+      "cliHint": "super-research-score idea --name ... --pain ... --wtp ... --gap ... --dist ... --speed ... --moat ..."
+    },
+    {
+      "id": "competitor-feature-gap",
+      "title": "Competitor Teardown, Pricing Ladder & Exploitable Gap Matrix",
+      "playbook": "competitor-teardown",
+      "keywords": ["doi thu", "phan tich doi thu", "soi doi thu", "competitor", "competitive intelligence", "so sanh doi thu", "feature gap", "battlecard", "ban do canh tranh"],
+      "engineRefs": [
+        "engines/startup-validation/INDEX.md",
+        "engines/marketing-research-models/SKILL.md",
+        "engines/disciplined-market-analyst/INDEX.md"
+      ],
+      "cliHint": "super-research-brief --type competitor"
+    },
+    {
+      "id": "voc-reddit-review-mining",
+      "title": "Voice-of-Customer Pain-Point Mining (Reddit, Reviews, Comments)",
+      "playbook": "voc-pain-mining",
+      "keywords": ["noi dau", "pain point", "voc", "voice of customer", "review 1 sao", "comment khach hang", "reddit", "khach hang phan nan", "user research", "phong van khach hang"],
+      "engineRefs": [
+        "engines/user-research-voc/SKILL.md",
+        "engines/last30days-pulse/last30days/SKILL.md",
+        "engines/ajtbd-next-move/INDEX.md"
+      ],
+      "cliHint": "super-research-brief --type deep && super-crawl comments/search"
+    },
+    {
+      "id": "ajtbd-product-discovery",
+      "title": "AJTBD Jobs-To-Be-Done & Unfamiliar Domain Product Discovery",
+      "playbook": "voc-pain-mining",
+      "keywords": ["jtbd", "ajtbd", "product discovery", "kham pha san pham", "edge case", "hanh vi nguoi dung", "value proposition", "nhu cau loi", "nganh la"],
+      "engineRefs": [
+        "engines/ajtbd-next-move/INDEX.md",
+        "engines/domain-product-research/SKILL.md",
+        "engines/product-discovery-ops/INDEX.md"
+      ],
+      "cliHint": "super-research-brief --type idea"
+    },
+    {
+      "id": "trend-pulse-30d",
+      "title": "30-Day Real-Time Trend Radar & Cross-Platform Signal Pulse",
+      "playbook": "trend-radar-30d",
+      "keywords": ["trend", "xu huong", "30 ngay", "last30days", "hot trend", "tin hieu thi truong", "dang hot", "song xu huong", "du luan", "social pulse"],
+      "engineRefs": [
+        "engines/last30days-pulse/last30days/SKILL.md",
+        "engines/x-deep-research/SKILL.md",
+        "engines/bettafish-opinion/SKILL.md"
+      ],
+      "cliHint": "super-research-brief --type trend"
+    },
+    {
+      "id": "x-twitter-signal-dive",
+      "title": "X/Twitter Deep Thread Tracking & Builder/KOL Sentiment Brief",
+      "playbook": "trend-radar-30d",
+      "keywords": ["x.com", "twitter", "thread x", "indie hacker", "build in public", "kol x", "tin hieu x"],
+      "engineRefs": [
+        "engines/x-deep-research/SKILL.md",
+        "engines/last30days-pulse/last30days/SKILL.md"
+      ],
+      "cliHint": "super-crawl search \"<topic>\" --sources x,hn"
+    },
+    {
+      "id": "market-sizing-consulting",
+      "title": "Consulting-Grade Market Sizing (TAM/SAM/SOM, Five Forces, PESTLE)",
+      "playbook": "market-sizing-report",
+      "keywords": ["quy mo thi truong", "tam sam som", "market size", "phan tich thi truong", "market research", "pestle", "five forces", "thi phan", "tong quan thi truong"],
+      "engineRefs": [
+        "engines/disciplined-market-analyst/INDEX.md",
+        "engines/industry-research-pack/INDEX.md",
+        "engines/marketing-research-models/SKILL.md"
+      ],
+      "cliHint": "super-research-score tam --accounts ... --arpu ..."
+    },
+    {
+      "id": "industry-value-chain",
+      "title": "Industry Value-Chain Mapping, Drivers & Structural Bottlenecks",
+      "playbook": "market-sizing-report",
+      "keywords": ["nghien cuu nganh", "chuoi gia tri", "industry research", "nganh hang", "dong luc nganh", "bieu do nganh", "mo hinh kinh doanh nganh"],
+      "engineRefs": [
+        "engines/industry-research-pack/INDEX.md",
+        "engines/disciplined-market-analyst/INDEX.md",
+        "engines/analytical-deep-research/SKILL.en.md"
+      ],
+      "cliHint": "super-research-brief --type market"
+    },
+    {
+      "id": "company-equity-due-diligence",
+      "title": "9-Chapter Company / Equity Deep Dive & Reproducible Valuation",
+      "playbook": "market-sizing-report",
+      "keywords": ["co phieu", "equity", "dinh gia", "dcf", "bao cao tai chinh", "due diligence", "tham dinh cong ty", "doanh nghiep", "ho so cong ty", "moat"],
+      "engineRefs": [
+        "engines/equity-deep-dive/SKILL.md",
+        "engines/industry-research-pack/INDEX.md",
+        "engines/disciplined-market-analyst/INDEX.md"
+      ],
+      "cliHint": "super-research-brief --type market"
+    },
+    {
+      "id": "deep-research-multiwave",
+      "title": "Exhaustive Multi-Wave Deep Research & Persistent Research Wiki",
+      "playbook": "deep-synthesis-proposal",
+      "keywords": ["deep research", "nghien cuu sau", "tim hieu sau", "dieu tra", "research sau", "tong hop kien thuc", "wiki nghien cuu", "kiem chung da nguon"],
+      "engineRefs": [
+        "engines/hyperresearch/deep-research/SKILL.md",
+        "engines/deep-research-hitl/INDEX.md",
+        "engines/enterprise-deep-research/SKILL.md"
+      ],
+      "cliHint": "super-research-brief --type deep && super-research-verify"
+    },
+    {
+      "id": "adversarial-redteam-thesis",
+      "title": "Adversarial Red-Team & Counter-Evidence Stress Test",
+      "playbook": "deep-synthesis-proposal",
+      "keywords": ["phan bien", "red team", "devil advocate", "tim lo hong", "rui ro", "counter evidence", "kiem chung", "fact check", "xac minh su that"],
+      "engineRefs": [
+        "engines/adversarial-research/SKILL.md",
+        "engines/analytical-deep-research/SKILL.en.md",
+        "engines/disciplined-market-analyst/INDEX.md"
+      ],
+      "cliHint": "super-research-verify <report.md>"
+    },
+    {
+      "id": "multi-doc-notebooklm-synthesis",
+      "title": "Multi-Document / PDF / Source Corpus Synthesis (NotebookLM Bridge)",
+      "playbook": "deep-synthesis-proposal",
+      "keywords": ["notebooklm", "tong hop tai lieu", "doc nhieu pdf", "kho tai lieu", "tong hop bao cao", "bao cao tong hop", "bao cao de xuat", "de xuat"],
+      "engineRefs": [
+        "engines/notebooklm-synthesis/SKILL.md",
+        "engines/hyperresearch/deep-research/SKILL.md",
+        "engines/analytical-deep-research/SKILL.en.md"
+      ],
+      "cliHint": "super-research-brief --type deep && super-research-verify"
+    },
+    {
+      "id": "vn-market-opportunity-brief",
+      "title": "Vietnam Market Niche, Consumer Psychology & Local Channel Research",
+      "playbook": "vn-niche-playbook",
+      "keywords": ["thi truong viet nam", "viet nam", "vn", "zalo", "ngach vn", "nguoi dung viet", "sme viet nam", "thi truong noi dia"],
+      "engineRefs": [
+        "engines/last30days-pulse/last30days/SKILL.md",
+        "engines/ecommerce-niche-pack/INDEX.md",
+        "engines/idea-validation-vc/INDEX.md"
+      ],
+      "cliHint": "super-research-brief --type niche --market vn"
+    }
+  ]
+}

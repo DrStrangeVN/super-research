@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-09T02:27:58.707Z",
+  "engines": {
+    "adversarial-research": {
+      "type": "git",
+      "repo": "https://github.com/tonyazhuuki/deep-research-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "8873ed026a781d392048974996e5a3dd79c5163c",
+      "commitDate": "2026-10-22T20:46:58+03:00",
+      "fileCount": 31
+    },
+    "ajtbd-next-move": {
+      "type": "git",
+      "repo": "https://github.com/zamesin/Next-Move-Theory-Canon-and-Skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "f8e87d10255b48d381ebc7fa65172960eb6d483f",
+      "commitDate": "2026-09-13T13:59:17+01:00",
+      "fileCount": 38
+    },
+    "analytical-deep-research": {
+      "type": "git",
+      "repo": "https://github.com/SeanEllyJames/deep-research-skill.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.en.md",
+      "branch": "main",
+      "sha": "d3e31981738b9b8f6a08d43505f9057098b88a74",
+      "commitDate": "2026-08-18T16:38:52+09:00",
+      "fileCount": 2
+    },
+    "bettafish-opinion": {
+      "type": "git",
+      "repo": "https://github.com/XiaoMaColtAI/BettaFish-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "cf011bf82d44024349310b379d9020383093c573",
+      "commitDate": "2026-03-07T18:33:56+08:00",
+      "fileCount": 81
+    },
+    "deep-research-hitl": {
+      "type": "git",
+      "repo": "https://github.com/Weizhena/Deep-Research-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "6ce38f60e3f8b22502c29873f96503a4e0c5addb",
+      "commitDate": "2026-08-23T11:25:07+08:00",
+      "fileCount": 14
+    },
+    "disciplined-market-analyst": {
+      "type": "git",
+      "repo": "https://github.com/genli-ai/market-research-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "8e7ad7a5220de8b1ff4c7e6f8046e7114f402803",
+      "commitDate": "2026-06-09T17:08:32+03:00",
+      "fileCount": 45
+    },
+    "domain-product-research": {
+      "type": "git",
+      "repo": "https://github.com/Cindyzhan1/domain-aware-product-research-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "0e40fdb48086ddaf3a9ac365c133102cbcfdc563",
+      "commitDate": "2026-11-20T20:42:57Z",
+      "fileCount": 1
+    },
+    "ecommerce-niche-pack": {
+      "type": "git",
+      "repo": "https://github.com/nexscope-ai/nexscope-ecommerce-skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "d3de0414597857bcd810bef789a7926560e37580",
+      "commitDate": "2026-12-08T18:39:06+08:00",
+      "fileCount": 104
+    },
+    "enterprise-deep-research": {
+      "type": "git",
+      "repo": "https://github.com/199-biotechnologies/claude-deep-research-skill.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "f2f2c0fa4e7617ca84c86b63f4bb40f77a746933",
+      "commitDate": "2026-04-11T23:18:07+01:00",
+      "fileCount": 13
+    },
+    "equity-deep-dive": {
+      "type": "git",
+      "repo": "https://github.com/rollingSirius/equity-research-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "3d94e64ff53b325d866ea4bff69ad81a5adca8f5",
+      "commitDate": "2026-08-12T22:21:11+08:00",
+      "fileCount": 33
+    },
+    "hyperresearch": {
+      "type": "git",
+      "repo": "https://github.com/jordan-gibbs/hyperresearch.git",
+      "license": "MIT",
+      "entrySkill": "deep-research/SKILL.md",
+      "branch": "main",
+      "sha": "ea74a73af425b7ab855864be9fdb6355de90d2bd",
+      "commitDate": "2026-12-08T12:05:09-07:00",
+      "fileCount": 2
+    },
+    "idea-validation-vc": {
+      "type": "git",
+      "repo": "https://github.com/MaxKmet/idea-validation-agents.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "3a4c800a3022e73e9997533b603c79b60ee7597a",
+      "commitDate": "2026-06-16T18:18:56+03:00",
+      "fileCount": 21
+    },
+    "industry-research-pack": {
+      "type": "git",
+      "repo": "https://github.com/hexiaofeier/hehe-industry-research-skill-pack.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "a97f742d20992c8097d98f43f3bfdcb0a31fce2d",
+      "commitDate": "2026-11-17T16:49:15+08:00",
+      "fileCount": 151
+    },
+    "last30days-pulse": {
+      "type": "git",
+      "repo": "https://github.com/mvanhorn/last30days-skill.git",
+      "license": "MIT",
+      "entrySkill": "last30days/SKILL.md",
+      "branch": "main",
+      "sha": "7b4eb89f74979945734c6c8601ef25f78e5ce476",
+      "commitDate": "2026-12-07T00:22:56-08:00",
+      "fileCount": 243
+    },
+    "marketing-research-models": {
+      "type": "git",
+      "repo": "https://github.com/ishwarjha/claude-marketing-research-skill.git",
+      "license": "Apache-2.0",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "0b31cbde9a51c4a0a1d2ceca68fd39db00f5c558",
+      "commitDate": "2026-03-07T15:14:24+05:30",
+      "fileCount": 1
+    },
+    "notebooklm-synthesis": {
+      "type": "git",
+      "repo": "https://github.com/claude-world/notebooklm-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "e6094355fb58d770b18312d57d3d045c425cb271",
+      "commitDate": "2026-10-21T13:45:54+08:00",
+      "fileCount": 4
+    },
+    "product-discovery-ops": {
+      "type": "git",
+      "repo": "https://github.com/levnikolaevich/claude-code-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "master",
+      "sha": "809845957a79a8e470d97a794ab7f19fa4f246b7",
+      "commitDate": "2026-11-11T08:54:48+01:00",
+      "fileCount": 4
+    },
+    "startup-ideation-kit": {
+      "type": "git",
+      "repo": "https://github.com/mohamedameen-io/StartupKit.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "35a9bf373f7efbb0aaa7c01e82fb8bb1ffb1f8bc",
+      "commitDate": "2026-04-22T12:34:42+02:00",
+      "fileCount": 71
+    },
+    "startup-validation": {
+      "type": "git",
+      "repo": "https://github.com/ferdinandobons/startup-skill.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "a5f97c317b93caedbb49d28f20e9ec283b2ec087",
+      "commitDate": "2026-07-01T09:02:21+02:00",
+      "fileCount": 44
+    },
+    "user-research-voc": {
+      "type": "git",
+      "repo": "https://github.com/cookiy-ai/user-research-skill.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "4aa62a47150e17b00bcade08f340aeb7755fd2c0",
+      "commitDate": "2026-11-12T17:54:55+08:00",
+      "fileCount": 18
+    },
+    "x-deep-research": {
+      "type": "git",
+      "repo": "https://github.com/rohunvora/x-research-skill.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "623cca7f41f2fb859bdd01dd7328b7b15da110ed",
+      "commitDate": "2026-02-19T03:42:50-05:00",
+      "fileCount": 2
+    },
+    "youtube-niche-research": {
+      "type": "git",
+      "repo": "https://github.com/TubeLabHQ/youtube-research-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "a8a674681e5297ce700ba9393e11cff451f2768a",
+      "commitDate": "2026-11-21T03:52:32Z",
+      "fileCount": 27
+    }
+  },
+  "trackedRuntimes": {
+    "bettafish": {
+      "repo": "https://github.com/666ghj/BettaFish.git",
+      "branch": "main",
+      "role": "Framework-free multi-agent public opinion & sentiment analysis engine",
+      "sha": "dbfa15610cacb1447ce0ee7d14d9a904b2f9e742"
+    },
+    "deer-flow": {
+      "repo": "https://github.com/bytedance/deer-flow.git",
+      "branch": "main",
+      "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
+      "sha": "f99a36b0caa8df4ebdbfba1d0150760d6ed81896"
+    },
+    "exa-mcp": {
+      "repo": "https://github.com/exa-labs/exa-mcp-server.git",
+      "branch": "main",
+      "role": "Neural semantic web search & company/topic retrieval MCP server",
+      "sha": "54b04a646d08d8b4d9ec7a480ff5333621ff9958"
+    },
+    "firecrawl-mcp": {
+      "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
+      "branch": "main",
+      "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
+      "sha": "481fa3c18948c342d68452c9fdaa9b04f74f36c4"
+    },
+    "gpt-researcher": {
+      "repo": "https://github.com/assafelovic/gpt-researcher.git",
+      "branch": "master",
+      "role": "Parallel autonomous web & local-document deep research report generator",
+      "sha": "5cdad9cb434754188b78bd998df18dd8d502cf7e"
+    },
+    "local-deep-research": {
+      "repo": "https://github.com/LearningCircuit/local-deep-research.git",
+      "branch": "main",
+      "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
+      "sha": "2f80ebeb71fd6f8914dfef38448d517281f1742d"
+    },
+    "mirofish": {
+      "repo": "https://github.com/666ghj/MiroFish.git",
+      "branch": "main",
+      "role": "Swarm intelligence simulation & multi-agent trend/market prediction engine",
+      "sha": "7657031ac01184afe2cb220f5ee3545573b5e843"
+    },
+    "open-deep-research": {
+      "repo": "https://github.com/langchain-ai/open_deep_research.git",
+      "branch": "main",
+      "role": "Modular LangGraph deep research workflow with MCP search/extract integration",
+      "sha": "1b7d2e80db9faa586165c60e09096dbbfd483a64"
+    },
+    "open-notebook": {
+      "repo": "https://github.com/lfnovo/open-notebook.git",
+      "branch": "main",
+      "role": "Self-hosted open-source NotebookLM alternative for multi-document synthesis",
+      "sha": "6590c0514ab57cfccad6b3a72ba63d6da474b164"
+    },
+    "searxng": {
+      "repo": "https://github.com/searxng/searxng.git",
+      "branch": "master",
+      "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
+      "sha": "41017942909eb759cf3f0ed820d7b8001582ef0a"
+    },
+    "storm": {
+      "repo": "https://github.com/stanford-oval/storm.git",
+      "branch": "main",
+      "role": "Multi-perspective persona interview & citation-verified Wikipedia-style topic synthesis",
+      "sha": "fb951af7744dab086e34962e9bc6fe878e145f83"
+    },
+    "super-crawl": {
+      "repo": "https://github.com/DrStrangeVN/super-crawl.git",
+      "branch": "main",
+      "role": "Zero-login 26-platform social & web extraction engine powering live research collection",
+      "sha": "e2540500cbec9f01cf66f2f6aebbf1178dc562f8"
+    },
+    "tavily-mcp": {
+      "repo": "https://github.com/tavily-ai/tavily-mcp.git",
+      "branch": "main",
+      "role": "Real-time AI search, extract, map & crawl MCP server",
+      "sha": "a65282ee41f1101f8a2b1a3d7548e151326c7106"
+    },
+    "tongyi-deepresearch": {
+      "repo": "https://github.com/Alibaba-NLP/DeepResearch.git",
+      "branch": "main",
+      "role": "Open-weights long-horizon deep research agent architecture",
+      "sha": "f72f75d8c3eb842f2bbbab096a12206ff66e270f"
+    },
+    "trendradar": {
+      "repo": "https://github.com/sansan0/TrendRadar.git",
+      "branch": "master",
+      "role": "Multi-platform real-time trend radar, RSS aggregation, MCP analysis & smart alerts",
+      "sha": "c4dd6063814018585399bcbc3d1a3d06c02bc7aa"
+    },
+    "vane": {
+      "repo": "https://github.com/ItzCrazyKns/Vane.git",
+      "branch": "master",
+      "role": "Self-hosted AI answering engine (formerly Perplexica)",
+      "sha": "81b04e803e4b286f5be6b4a937d4d5904542b298"
+    }
+  }
+}
