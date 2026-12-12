@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:39:34.598Z",
+  "updatedAt": "2026-12-12T00:44:16.416Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -138,9 +138,9 @@
       "license": "MIT",
       "entrySkill": "last30days/SKILL.md",
       "branch": "main",
-      "sha": "718f3e3d9f230d06ae7da0d45cfeabc2a97298f1",
-      "commitDate": "2026-12-10T07:10:00-08:00",
-      "fileCount": 244
+      "sha": "3c8e96b510eff2d42de2b87468ea3210670a10b9",
+      "commitDate": "2026-12-11T17:10:40-05:00",
+      "fileCount": 245
     },
     "marketing-research-models": {
       "type": "git",
@@ -198,8 +198,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "4aa62a47150e17b00bcade08f340aeb7755fd2c0",
-      "commitDate": "2026-11-12T17:54:55+08:00",
+      "sha": "c719240fd94cda597d2078b9fdd0bbadc95ddf34",
+      "commitDate": "2026-12-11T17:52:44+08:00",
       "fileCount": 18
     },
     "x-deep-research": {
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "b025bc147bae4ae9cd3011fcab3d5df41c99cbd1"
+      "sha": "2dcb30d38ee9533424ce392bd1c82a6c087ef7db"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -246,7 +246,7 @@
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
       "branch": "main",
       "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
-      "sha": "ed88354aa3724ce88b455f023f5e1920df9467b4"
+      "sha": "5b6687d4687f798577972e765aee40cd1e48f8a8"
     },
     "gpt-researcher": {
       "repo": "https://github.com/assafelovic/gpt-researcher.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "42703591faa9b55ab42e28aeb3d3b3687a87d957"
+      "sha": "d1010920c80def616f4da647396efcac5f42d2d9"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -282,7 +282,7 @@
       "repo": "https://github.com/searxng/searxng.git",
       "branch": "master",
       "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
-      "sha": "41017942909eb759cf3f0ed820d7b8001582ef0a"
+      "sha": "810901eb5506e1f62c0c57bf44c846e9361a78d0"
     },
     "storm": {
       "repo": "https://github.com/stanford-oval/storm.git",
