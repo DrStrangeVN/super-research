@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T01:39:14.326Z",
+  "updatedAt": "2026-12-13T23:00:07.587Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -138,8 +138,8 @@
       "license": "MIT",
       "entrySkill": "last30days/SKILL.md",
       "branch": "main",
-      "sha": "3c8e96b510eff2d42de2b87468ea3210670a10b9",
-      "commitDate": "2026-12-11T17:10:40-05:00",
+      "sha": "2f6d2437a734eb96b99efe5e6f6ae3c86ac461f7",
+      "commitDate": "2026-12-12T19:15:21-08:00",
       "fileCount": 245
     },
     "marketing-research-models": {
@@ -234,19 +234,19 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "d3d82490c4f40e6beb5a80f8744c408d51cbbb20"
+      "sha": "2d7d8f24eb5eda7bfeee1163aa1c2dc66e4dcdcf"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
       "branch": "main",
       "role": "Neural semantic web search & company/topic retrieval MCP server",
-      "sha": "54b04a646d08d8b4d9ec7a480ff5333621ff9958"
+      "sha": "bbe98d3bafe9f6ed08e76d549e6947c34775296b"
     },
     "firecrawl-mcp": {
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
       "branch": "main",
       "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
-      "sha": "f3442096ab770153fec865faec1034dfd6f413bc"
+      "sha": "11a16a94d4ea36aa82110671f9ad8fe954beca72"
     },
     "gpt-researcher": {
       "repo": "https://github.com/assafelovic/gpt-researcher.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "82f74de7a86a732a0fae0f825ad99c17975a42fc"
+      "sha": "6bed40a0468caa1067d8fb3bce71d82effc2f07a"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
