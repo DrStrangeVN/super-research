@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T23:18:08.928Z",
+  "updatedAt": "2026-12-13T01:39:14.326Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "0a985246fed8c4e21f1d1b8fddf6124183b42b89"
+      "sha": "d3d82490c4f40e6beb5a80f8744c408d51cbbb20"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "914586096c80aaf92a9f9f14a12769fcca6567f0"
+      "sha": "82f74de7a86a732a0fae0f825ad99c17975a42fc"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
