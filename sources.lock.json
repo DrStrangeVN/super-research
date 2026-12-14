@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T23:00:07.587Z",
+  "updatedAt": "2026-12-14T01:38:24.477Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "6bed40a0468caa1067d8fb3bce71d82effc2f07a"
+      "sha": "c103342ab26aafb895ece2513317df35b04d18f8"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
