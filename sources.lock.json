@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T03:04:08.216Z",
+  "updatedAt": "2026-12-16T18:13:26.211Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -218,8 +218,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "ae72467a96594598d6fa2b1f8c73efa90e3a11d7",
-      "commitDate": "2026-12-16T01:33:09Z",
+      "sha": "9573e36cdaa06bb0cf9c2a53aa473d214f992c8f",
+      "commitDate": "2026-12-16T16:03:31Z",
       "fileCount": 28
     }
   },
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "e01ac221afee55d64d1d39d717a92964ac788a97"
+      "sha": "9a6a6089b1b911595edbb06b3809a07440abde27"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -246,7 +246,7 @@
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
       "branch": "main",
       "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
-      "sha": "51980400d80fa08f9c4894316e022cd5ebb30356"
+      "sha": "1ba7b424a147c0771cce997a87501d9abff286fb"
     },
     "gpt-researcher": {
       "repo": "https://github.com/assafelovic/gpt-researcher.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "835e4c44c0eb655588bf1bb21b7d187bcee383cc"
+      "sha": "8154086764c62318ec46d30582630d02f951aef3"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -282,7 +282,7 @@
       "repo": "https://github.com/searxng/searxng.git",
       "branch": "master",
       "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
-      "sha": "24d2ed53d4df3d2693700beae5c2db3a610e67e3"
+      "sha": "8394d4f5bd83c6ef9487d03c2eace3f5b71047f7"
     },
     "storm": {
       "repo": "https://github.com/stanford-oval/storm.git",
