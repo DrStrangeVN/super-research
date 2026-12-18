@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:41:43.816Z",
+  "updatedAt": "2026-12-18T14:14:20.798Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -138,9 +138,9 @@
       "license": "MIT",
       "entrySkill": "last30days/SKILL.md",
       "branch": "main",
-      "sha": "f82b1b7c867c9ea79a4918ce6c8a004d124b5bcf",
-      "commitDate": "2026-12-17T17:25:56-08:00",
-      "fileCount": 246
+      "sha": "38a6cfb52081aa77c3bf9264cc254bc959d3903a",
+      "commitDate": "2026-12-18T03:49:30-08:00",
+      "fileCount": 248
     },
     "marketing-research-models": {
       "type": "git",
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "dfd78506ec6a5833eefd05caac980135d3ac2ead"
+      "sha": "aa404a61ce8a20e2a8bc853604d2445cb4a3a471"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "5a2169aa9fe68f48f9412f0ab259666cdf1f00c5"
+      "sha": "6ba1f94e01646752d62a1d970b7abce4f4193eac"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -276,13 +276,13 @@
       "repo": "https://github.com/lfnovo/open-notebook.git",
       "branch": "main",
       "role": "Self-hosted open-source NotebookLM alternative for multi-document synthesis",
-      "sha": "6f29fa0937ca23712d81f5d75ad04308237dbbfb"
+      "sha": "cc6f340a9e66bfba20d9481b82730351afb254dd"
     },
     "searxng": {
       "repo": "https://github.com/searxng/searxng.git",
       "branch": "master",
       "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
-      "sha": "8394d4f5bd83c6ef9487d03c2eace3f5b71047f7"
+      "sha": "f1f69fe65001de5f02b325c04257c223351b4a12"
     },
     "storm": {
       "repo": "https://github.com/stanford-oval/storm.git",
@@ -312,7 +312,7 @@
       "repo": "https://github.com/sansan0/TrendRadar.git",
       "branch": "master",
       "role": "Multi-platform real-time trend radar, RSS aggregation, MCP analysis & smart alerts",
-      "sha": "c4dd6063814018585399bcbc3d1a3d06c02bc7aa"
+      "sha": "93c400e791d70cade2d1be46f4f9aace9e6efac2"
     },
     "vane": {
       "repo": "https://github.com/ItzCrazyKns/Vane.git",
