@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:44:49.193Z",
+  "updatedAt": "2026-12-19T13:29:05.996Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -138,8 +138,8 @@
       "license": "MIT",
       "entrySkill": "last30days/SKILL.md",
       "branch": "main",
-      "sha": "38a6cfb52081aa77c3bf9264cc254bc959d3903a",
-      "commitDate": "2026-12-18T03:49:30-08:00",
+      "sha": "50796793998d064389de18a00617602f4e19a145",
+      "commitDate": "2026-12-19T05:28:28-08:00",
       "fileCount": 248
     },
     "marketing-research-models": {
@@ -234,13 +234,13 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "08d035bff053a41357ec71be02c371cbdf978e08"
+      "sha": "64f6d83e43893e6af8abfe3590905537ebe5095c"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
       "branch": "main",
       "role": "Neural semantic web search & company/topic retrieval MCP server",
-      "sha": "bbe98d3bafe9f6ed08e76d549e6947c34775296b"
+      "sha": "54f2e2d196b21b4cfc6d6464aed220cdb7b16752"
     },
     "firecrawl-mcp": {
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "ceec2e8579349f48bb9756eae4c639df900b6bc1"
+      "sha": "5a8ccfd758f3e3ca4175df1eb560271266c9230b"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -294,7 +294,7 @@
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
       "branch": "main",
       "role": "Zero-login 26-platform social & web extraction engine powering live research collection",
-      "sha": "c10255360da5e1f060b2baf058a664e8fb2f75d8"
+      "sha": "8e63d535d15742d82e6f01b81c34bfdbbacf3852"
     },
     "tavily-mcp": {
       "repo": "https://github.com/tavily-ai/tavily-mcp.git",
