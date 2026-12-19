@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:14:20.798Z",
+  "updatedAt": "2026-12-19T01:44:49.193Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "aa404a61ce8a20e2a8bc853604d2445cb4a3a471"
+      "sha": "08d035bff053a41357ec71be02c371cbdf978e08"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -246,7 +246,7 @@
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
       "branch": "main",
       "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
-      "sha": "b46da83d3ad85cdf37cd5e023ba3bf433bd9313e"
+      "sha": "ea0bad168a7f42a89092c698315457594ab30beb"
     },
     "gpt-researcher": {
       "repo": "https://github.com/assafelovic/gpt-researcher.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "6ba1f94e01646752d62a1d970b7abce4f4193eac"
+      "sha": "ceec2e8579349f48bb9756eae4c639df900b6bc1"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -282,7 +282,7 @@
       "repo": "https://github.com/searxng/searxng.git",
       "branch": "master",
       "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
-      "sha": "f1f69fe65001de5f02b325c04257c223351b4a12"
+      "sha": "d370bd309721f54f4548c93c13fc2161153c4634"
     },
     "storm": {
       "repo": "https://github.com/stanford-oval/storm.git",
