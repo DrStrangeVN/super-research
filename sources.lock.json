@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:41:07.079Z",
+  "updatedAt": "2026-12-20T13:39:02.833Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "336c9d4595745985db1d49b0737d318db9355b78",
-      "commitDate": "2026-12-17T15:43:58+03:00",
+      "sha": "91a41ac37a60197b081c0c28c568fd48006c1a99",
+      "commitDate": "2026-12-20T16:29:02+03:00",
       "fileCount": 66
     },
     "domain-product-research": {
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "1af1dca06dd5690b70120c1d6f72060f3d589f6c"
+      "sha": "065155d904648c45b2d1a3963ee032c98e4d8333"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "f5ce072e5cc88a6e8fce1a2400d9712e72231a90"
+      "sha": "59309d58738a14d76b3e259cffc452039fe9dcb2"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -294,7 +294,7 @@
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
       "branch": "main",
       "role": "Zero-login 26-platform social & web extraction engine powering live research collection",
-      "sha": "8e63d535d15742d82e6f01b81c34bfdbbacf3852"
+      "sha": "d03d03bab1a48602314883c4274039046405561d"
     },
     "tavily-mcp": {
       "repo": "https://github.com/tavily-ai/tavily-mcp.git",
