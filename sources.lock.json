@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T01:40:17.172Z",
+  "updatedAt": "2026-12-22T15:13:56.745Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -198,9 +198,9 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "c719240fd94cda597d2078b9fdd0bbadc95ddf34",
-      "commitDate": "2026-12-11T17:52:44+08:00",
-      "fileCount": 18
+      "sha": "12f0ce777af232bf3732adc7a4056375de779800",
+      "commitDate": "2026-12-22T14:22:38+08:00",
+      "fileCount": 19
     },
     "x-deep-research": {
       "type": "git",
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "f8fa22e2e23adef1ad27a17b9a006b7f39b56f8f"
+      "sha": "b7eca33333e8158c091f5cc66625bb1a3a95682c"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -246,7 +246,7 @@
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
       "branch": "main",
       "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
-      "sha": "ccf883ae892b8d1f2c37b2de94d5b6aa84f5a1bb"
+      "sha": "3d1a3b63583bed1370e5881aaa5728f2d6f77002"
     },
     "gpt-researcher": {
       "repo": "https://github.com/assafelovic/gpt-researcher.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "b126cb1129c017214668bf30f99ab8ee9f875eab"
+      "sha": "725d6ee32d701645b01aefd2ad9d40bf12c4c61e"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -282,7 +282,7 @@
       "repo": "https://github.com/searxng/searxng.git",
       "branch": "master",
       "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
-      "sha": "7338ddb4683a620c534c4803b7c29dc091949131"
+      "sha": "3d7dbb6a3d56a70ee3126750a152168a9baca078"
     },
     "storm": {
       "repo": "https://github.com/stanford-oval/storm.git",
@@ -294,7 +294,7 @@
       "repo": "https://github.com/DrStrangeVN/super-crawl.git",
       "branch": "main",
       "role": "Zero-login 26-platform social & web extraction engine powering live research collection",
-      "sha": "d03d03bab1a48602314883c4274039046405561d"
+      "sha": "5191fc0794b0a11305744e3ea6f9a68b6172a8ac"
     },
     "tavily-mcp": {
       "repo": "https://github.com/tavily-ai/tavily-mcp.git",
