@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T15:13:56.745Z",
+  "updatedAt": "2026-12-23T15:03:37.967Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "91a41ac37a60197b081c0c28c568fd48006c1a99",
-      "commitDate": "2026-12-20T16:29:02+03:00",
+      "sha": "8aae5e4936688559ac88bfd9406b7d3f952c6d70",
+      "commitDate": "2026-12-23T15:59:18+03:00",
       "fileCount": 66
     },
     "domain-product-research": {
@@ -198,9 +198,9 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "12f0ce777af232bf3732adc7a4056375de779800",
-      "commitDate": "2026-12-22T14:22:38+08:00",
-      "fileCount": 19
+      "sha": "778ec7b500adf43877b26d115a0642ac00901591",
+      "commitDate": "2026-12-23T18:11:11+08:00",
+      "fileCount": 13
     },
     "x-deep-research": {
       "type": "git",
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "b7eca33333e8158c091f5cc66625bb1a3a95682c"
+      "sha": "64c63b17dd4e060f3cb8dbc69d5476f9439329d1"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -246,7 +246,7 @@
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
       "branch": "main",
       "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
-      "sha": "3d1a3b63583bed1370e5881aaa5728f2d6f77002"
+      "sha": "ac93a3c8ed17a3ff4f7f8513abdfebd6ae6a6606"
     },
     "gpt-researcher": {
       "repo": "https://github.com/assafelovic/gpt-researcher.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "725d6ee32d701645b01aefd2ad9d40bf12c4c61e"
+      "sha": "79f0960e9cc2a35a3f9558248303f194fe3ac1ca"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -276,13 +276,13 @@
       "repo": "https://github.com/lfnovo/open-notebook.git",
       "branch": "main",
       "role": "Self-hosted open-source NotebookLM alternative for multi-document synthesis",
-      "sha": "cc6f340a9e66bfba20d9481b82730351afb254dd"
+      "sha": "f8a0c6765345bfaf3fd29d48c6b357d961f94e15"
     },
     "searxng": {
       "repo": "https://github.com/searxng/searxng.git",
       "branch": "master",
       "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
-      "sha": "3d7dbb6a3d56a70ee3126750a152168a9baca078"
+      "sha": "83df62b08fba75f8bc54de31e44a105291cbd125"
     },
     "storm": {
       "repo": "https://github.com/stanford-oval/storm.git",
@@ -300,7 +300,7 @@
       "repo": "https://github.com/tavily-ai/tavily-mcp.git",
       "branch": "main",
       "role": "Real-time AI search, extract, map & crawl MCP server",
-      "sha": "a65282ee41f1101f8a2b1a3d7548e151326c7106"
+      "sha": "96c25be5ff34aaaa80eab1fdb3e16128b818389c"
     },
     "tongyi-deepresearch": {
       "repo": "https://github.com/Alibaba-NLP/DeepResearch.git",
