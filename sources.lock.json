@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T01:39:08.234Z",
+  "updatedAt": "2026-12-26T14:23:40.188Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "40c0d6a471a050cd57e3a0d0324bec997fdb33e9"
+      "sha": "3a38f85015e094ac3a674385208929d5f0a97c30"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "306ed1fb48f52e075d555b7d93455872a0baaada"
+      "sha": "552aaac6a3dded6b090be37dcf8ae5a907b10816"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -276,13 +276,13 @@
       "repo": "https://github.com/lfnovo/open-notebook.git",
       "branch": "main",
       "role": "Self-hosted open-source NotebookLM alternative for multi-document synthesis",
-      "sha": "16b67744fed6f3289205275c7aeebdc2240724e9"
+      "sha": "7167ac836f2fc4ca689424e8e8d3005248c06b48"
     },
     "searxng": {
       "repo": "https://github.com/searxng/searxng.git",
       "branch": "master",
       "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
-      "sha": "9d6818d9a54aaea9a11f0f47c67cc3e2574aa02e"
+      "sha": "34c191342322802232b0769e07c3bf5c48e22a93"
     },
     "storm": {
       "repo": "https://github.com/stanford-oval/storm.git",
@@ -312,7 +312,7 @@
       "repo": "https://github.com/sansan0/TrendRadar.git",
       "branch": "master",
       "role": "Multi-platform real-time trend radar, RSS aggregation, MCP analysis & smart alerts",
-      "sha": "93c400e791d70cade2d1be46f4f9aace9e6efac2"
+      "sha": "a0bf3b4e759b1cc60b0605126548309b46d5700f"
     },
     "vane": {
       "repo": "https://github.com/ItzCrazyKns/Vane.git",
