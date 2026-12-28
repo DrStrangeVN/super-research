@@ -69,27 +69,3 @@ Read **only** the specific `SKILL.md` needed for the current task.
 | Skill | Entry | Purpose |
 |---|---|---|
 | `google-trends-time` | [google-trends-time/SKILL.md](google-trends-time/SKILL.md) | Read entry SKILL.md for instructions. |
-
-## tiktok-ads
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `ecommerce.chuhaijiang-tiktok-ads` | [tiktok-ads/SKILL.md](tiktok-ads/SKILL.md) | Research public TikTok ads and creative assets through Nexscope. |
-
-## tiktok-product
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `ecommerce.chuhaijiang-tiktok-product` | [tiktok-product/SKILL.md](tiktok-product/SKILL.md) | Research public TikTok Shop products and related market entities through Nexscope. |
-
-## tiktok-shop
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `ecommerce.chuhaijiang-tiktok-shop` | [tiktok-shop/SKILL.md](tiktok-shop/SKILL.md) | Research public TikTok Shop stores and related entities through Nexscope. |
-
-## tiktok-video
-
-| Skill | Entry | Purpose |
-|---|---|---|
-| `ecommerce.chuhaijiang-tiktok-video` | [tiktok-video/SKILL.md](tiktok-video/SKILL.md) | Research public TikTok videos and commerce relationships through Nexscope. |

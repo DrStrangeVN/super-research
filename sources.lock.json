@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T01:38:54.853Z",
+  "updatedAt": "2026-12-28T18:02:24.879Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -78,9 +78,9 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "722f218d9bba3933d76dea58aac2a53096f09013",
-      "commitDate": "2026-12-10T17:00:09+08:00",
-      "fileCount": 106
+      "sha": "ee0e7d8e0ba42d387fb99eaf8393ef0ddfa9eb16",
+      "commitDate": "2026-12-28T15:52:17+08:00",
+      "fileCount": 90
     },
     "enterprise-deep-research": {
       "type": "git",
@@ -198,8 +198,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "2c61cbf147a77e399b0b8520eb78d7ea60c0dae5",
-      "commitDate": "2026-12-25T18:30:11+08:00",
+      "sha": "ddffd83fdddc23f7f03db78bce0db1bca9d75491",
+      "commitDate": "2026-12-28T13:58:12+08:00",
       "fileCount": 13
     },
     "x-deep-research": {
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "254145cce747d10f1b8dd10443997d471c2e8611"
+      "sha": "260786be602b8f7d18c5d65103ef6109feb74391"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -246,7 +246,7 @@
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server.git",
       "branch": "main",
       "role": "MCP server for web search, clean Markdown scraping, mapping & extraction",
-      "sha": "1b5e22414e377e7f6f4b719fd02fd13f08434636"
+      "sha": "d5273da95956a88151caa6b73adafc2359ac3361"
     },
     "gpt-researcher": {
       "repo": "https://github.com/assafelovic/gpt-researcher.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "3c6ab936ea814442438f99e631cdd080d19051b0"
+      "sha": "5dd219ff2c576d0c64990548d90475ecbdff2b2a"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
