@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:57:51.805Z",
+  "updatedAt": "2027-01-02T14:44:34.922Z",
   "engines": {
     "adversarial-research": {
       "type": "git",
@@ -98,9 +98,9 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "d7ee6096a67b6752d571804f8ba2120fac8a6fbd",
-      "commitDate": "2026-12-30T02:44:37+08:00",
-      "fileCount": 33
+      "sha": "3a978f16bc0f005f158f4400e4e72f30fedea3ac",
+      "commitDate": "2027-01-02T11:47:14Z",
+      "fileCount": 72
     },
     "hyperresearch": {
       "type": "git",
@@ -108,8 +108,8 @@
       "license": "MIT",
       "entrySkill": "deep-research/SKILL.md",
       "branch": "main",
-      "sha": "ea74a73af425b7ab855864be9fdb6355de90d2bd",
-      "commitDate": "2026-12-08T12:05:09-07:00",
+      "sha": "8dc750a359732ef8dd1afacc8deada9fa5cca0b2",
+      "commitDate": "2027-01-02T02:18:35-07:00",
       "fileCount": 2
     },
     "idea-validation-vc": {
@@ -138,8 +138,8 @@
       "license": "MIT",
       "entrySkill": "last30days/SKILL.md",
       "branch": "main",
-      "sha": "9b89f81a79a0669066d2fcb3345424435c377040",
-      "commitDate": "2026-12-30T11:14:07-06:00",
+      "sha": "0de4243f96007bffd973bafda4424f7a43fe607f",
+      "commitDate": "2027-01-02T20:08:21+07:00",
       "fileCount": 250
     },
     "marketing-research-models": {
@@ -218,8 +218,8 @@
       "license": "MIT",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "2fef9082d4371b66fa580da33869351f637a8e1d",
-      "commitDate": "2026-12-28T00:09:25Z",
+      "sha": "4e5cb3a64d10912b9661e247574a65028635eb03",
+      "commitDate": "2027-01-02T14:43:14Z",
       "fileCount": 29
     }
   },
@@ -234,7 +234,7 @@
       "repo": "https://github.com/bytedance/deer-flow.git",
       "branch": "main",
       "role": "Long-horizon SuperAgent harness for autonomous deep research, sandboxes & artifact creation",
-      "sha": "f25371045639d46b9399c4221a0489c5494b4671"
+      "sha": "75fd543e9f624e5696e3203ee961fd6cb1ec78f6"
     },
     "exa-mcp": {
       "repo": "https://github.com/exa-labs/exa-mcp-server.git",
@@ -258,7 +258,7 @@
       "repo": "https://github.com/LearningCircuit/local-deep-research.git",
       "branch": "main",
       "role": "Encrypted 100% local deep research across 10+ search engines, arXiv, PubMed & private docs",
-      "sha": "ac4e484bd0300b1da657d3ef2d57ddcfc127a043"
+      "sha": "3c29a4cadcd120db4a1a208cfa9d9042542630f5"
     },
     "mirofish": {
       "repo": "https://github.com/666ghj/MiroFish.git",
@@ -282,7 +282,7 @@
       "repo": "https://github.com/searxng/searxng.git",
       "branch": "master",
       "role": "Self-hosted privacy-first metasearch engine (zero API key limits)",
-      "sha": "07324fe00d8e3650f8afab44e3bd5f7a614c87c5"
+      "sha": "010a6fd67591e78e3f5fa5c31dc0f55d44e81982"
     },
     "storm": {
       "repo": "https://github.com/stanford-oval/storm.git",

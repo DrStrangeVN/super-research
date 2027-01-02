@@ -6,30 +6,25 @@
 
 依次为：结论框 → Tearsheet → 预期差 Gap 表。读者 60 秒内应获得完整决策信息。
 
-**报告语言**：默认使用用户请求语言；若用户未明确，用当前对话中用户与 Agent 的常用沟通语言。用户显式指定语言时优先遵守。标题、章节名、缺失数据标记、事实/判断标记、免责声明和图表说明必须统一语言；英文报告使用 `My view` / `Not obtained` / `Sources and timestamps` 等等价标记。
+**报告语言**：默认使用用户请求语言；若用户未明确，用当前对话中用户与 Agent 的常用沟通语言。用户显式指定语言时优先遵守。标题、章节名、缺失数据标记、事实/判断标记、免责声明和图表说明必须统一语言；中文报告使用“我的判断”“未获取到”“数据来源与时间戳”。用户用繁体时，正文和 packet 的 claims 全文用繁体；检查器两种字形都认，绑定的数字和结论自动转为繁体。
 
 **结论框**（引用块，放标题之后第一屏）：
 
 > **内在价值判断：低估**｜**未来 1–3 个月市场交易方向：偏上**｜**投资动作：分批买入**
+>
 > （估值标签由标定规则产出｜财报可信度 A｜置信度 中高）
+>
 > 一句话论点：市场把 X 定价成 Y，但证据 Z 显示……
+>
 > 综合估值区间 $L–$H（现价 $P，隐含空间 +a% ~ +b%）｜上行证伪：……｜下行证伪：……
 
 **Tearsheet**（一页速览表）：现价/市值/52周区间/关键倍数/护城河/财报可信度/催化剂 Top1/上行证伪 Top1/下行证伪 Top1，每行带来源+时间戳。
 
 **方向纪律**：内在价值判断回答"值多少钱"，市场交易方向回答"接下来 1–3 个月市场最可能先交易哪个变量"，投资动作回答"在当前赔率和不确定性下怎么做"。三者可以不同，但不能混写成一句结论。
 
-英文报告可用等价头部：
-
-> **Intrinsic value view: Undervalued** | **1-3 month market trading direction: Upward bias** | **Action: Accumulate in tranches**
-> (Valuation label from the calibration rule | Earnings credibility A | Confidence: Medium-high)
-> One-sentence thesis: The market prices X as Y, but evidence Z suggests...
-> Fair value range $L-$H (current price $P, implied upside +a% to +b%) | Upside invalidation: ... | Downside invalidation: ...
-
 ## 2. 章节写法
 
 - 每章第一行：**「本章要点：」+ ≤2 句结论**。先给答案再给论证，读者可只读要点扫完全文。
-- 英文报告每章第一行使用 **"Key takeaways:"**；中文报告使用 **"本章要点："**。
 - 段落 ≤5 行；超过就拆或改表格。连续 3 段没有数字的分析要警惕——多半是空话。
 - "事实"与"我的判断"用标记显式分离；判断句给出依据编号或数据。
 - 图表就近原则：表格紧跟引用它的论述，不集中堆在章末。
@@ -69,9 +64,11 @@ EVA/剩余收益          ▓▓▓▓▓▓▓ 160———205
 | 九章报告 **PDF** | **交付物（默认）** | 用户未指明格式时一律交付 PDF；由 .md 源稿转换（pdf 技能或 md→PDF 工具链），确认报告语言对应字体与表格渲染 |
 | 报告 .md / .docx / .xlsx workbook | 交付物（仅用户指明时） | xlsx workbook 含假设/DCF/情景/输出四页（xlsx 技能） |
 | Tearsheet | 交付物（内嵌） | 报告头部内嵌，非独立文件 |
-| 估值假设 JSON | 内部留档 | dcf.py config，留在工作目录供复算；关键假设以摘要写入报告附录 |
+| 估值假设 JSON / packet | 内部留档 | DCF 或行业模型输入、来源事实、结论绑定和 report_sha256；字段见 research-contract.md |
 | 检查器输出 | 内部留档 | 结果摘要写入报告附录 |
 | 财务 CSV / 脚本原始输出 | 内部留档 | 用户索要时才提供 |
+
+交付前执行 `check_research_output.py --delivery --packet ... --report ... --financials ...`。PDF 生成后用 `research_delivery.py check-pdf` 检查文本与结论、渲染全部页面，再逐页检查字体/表格/重叠；视觉检查记录必须绑定 PDF 哈希。缺少 PDF 工具时说明限制并交付 Markdown，不宣称 PDF 已通过。宿主没有附件工具时给报告绝对路径链接。
 
 ## 6. 长度与密度纪律
 
@@ -94,5 +91,5 @@ EVA/剩余收益          ▓▓▓▓▓▓▓ 160———205
 - 每条核心预测使用区间和明确验证日期，不使用“长期向好”之类无法到期判定的句子。
 - 经营 KPI、催化剂路径、估值倍数与股价/总回报分开记录；股价方向错误不自动等于经营判断错误，反之亦然。
 - 更新报告时保留旧预测和原时间戳，只追加实际结果、命中状态、误差归因和模型回写。
+- 使用 `forecast_ledger.py freeze/review/due/verify` 留档，定义见 `market-path.md`。事后导入和事前登记分开；估值区间不做“真值命中率”，交易方向按同期基准、成本和完整价格路径评分。
 - 命中状态只使用：命中、部分命中、未命中、无法验证；“无法验证”必须解释缺失数据或事件延期。
-- 英文报告使用 `Forecast register`、`Validation date`、`Hit / Partial hit / Miss / Not verifiable` 等价字段。
